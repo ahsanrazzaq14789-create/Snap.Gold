@@ -29,7 +29,7 @@ jobs:
       - name: Extract SnapGold Project
         run: |
           mkdir -p project
-          unzip -q Snap_Gold_Android_Project.zip -d project
+          unzip -q SnapGold_Settings_Safety_Update.zip -d project
 
           test -f project/settings.gradle
           test -f project/app/build.gradle
